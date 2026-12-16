@@ -47,7 +47,7 @@ jobs:
           fetch-depth: 0 # The release guard and release-it read tags and commits
           token: ${{ secrets.GH_TOKEN }}
       - name: Setup Node.js environment
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           # Ships npm 11, which supports trusted publishing (needs >= 11.5.1).
           # Don't upgrade to npm@latest: npm 12 blocks dependency install scripts.
@@ -89,7 +89,7 @@ jobs:
     permissions:
       issues: write
     steps:
-      - uses: drivendataorg/failed-build-issue-action@940568ce50eeef3f31a920614cefcc6102d2f930 # v1.3.0
+      - uses: drivendataorg/failed-build-issue-action@20c082d7b8ad9e32464211b83fe07b1175164335 # v1.4.0
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           label-name: 'problems: 💔 build failed'
